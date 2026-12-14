@@ -51,9 +51,9 @@ KoppaJS starter that:
 - The starter must include its runtime and build configuration:
   `package.json`, `tsconfig.json`, and `vite.config.mjs`.
 - Every starter `package.json` must declare `@koppajs/koppajs-core` pinned to
-  `3.0.14`.
+  `3.1.0`.
 - The `router` starter `package.json` must declare
-  `@koppajs/koppajs-router` pinned to `0.1.7`.
+  `@koppajs/koppajs-router` pinned to `0.2.0`.
 - Every final renderable route in the `router` starter, including the wildcard
   fallback, must declare a non-empty `title`, `description`, and `componentTag`.
 - The starter must expose `dev`, `build`, `typecheck`, and `serve` scripts in
