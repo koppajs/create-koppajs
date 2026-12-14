@@ -16,6 +16,17 @@ _No unreleased changes yet._
 
 ---
 
+## [1.3.5] — Core and Router Baseline Refresh
+
+**2026-12-14**
+
+### Changed
+
+- Updated `@koppajs/koppajs-core` from `3.0.14` to `3.1.0` in both starters.
+- Updated `@koppajs/koppajs-router` from `0.1.7` to `0.2.0` in the router starter.
+
+---
+
 ## [1.3.4] — Core Baseline Refresh
 
 **2026-11-23**
