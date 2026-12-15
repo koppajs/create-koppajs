@@ -55,7 +55,7 @@ KoppaJS starter that:
 - Every starter must pin `@koppajs/koppajs-vite-plugin` to `2.0.1` in
   `devDependencies`.
 - The `router` starter `package.json` must declare
-  `@koppajs/koppajs-router` pinned to `0.2.0`.
+  `@koppajs/koppajs-router` pinned to `0.2.1`.
 - The `router` starter must pass Core’s `whenComponentTreeReady` to
   `presentation.waitUntilReady` in the router constructor.
 - Every final renderable route in the `router` starter, including the wildcard
