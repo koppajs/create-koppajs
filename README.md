@@ -96,7 +96,8 @@ options or `--version` to check the CLI version.
 
 - **minimal** (default): a small KoppaJS app with Vite and TypeScript.
 - **router**: the same foundation plus `@koppajs/koppajs-router`, two pages,
-  navigation, and a not-found fallback.
+  navigation, and a not-found fallback. The router keeps the previous page
+  visible until the next component tree is ready.
 
 Both starters include their own setup README. They do not add this repository's
 release workflows, governance files, lockfile, or lint and test tooling to your

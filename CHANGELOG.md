@@ -12,7 +12,11 @@ not every internal refactor.
 
 ## [Unreleased]
 
-_No unreleased changes yet._
+### Changed
+
+- Pin `@koppajs/koppajs-vite-plugin` to `2.0.1` in both starters.
+- Use Core’s `whenComponentTreeReady` for `presentation.waitUntilReady` in
+  the router starter.
 
 ---
 

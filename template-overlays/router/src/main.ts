@@ -1,4 +1,4 @@
-import { Core } from "@koppajs/koppajs-core";
+import { Core, whenComponentTreeReady } from "@koppajs/koppajs-core";
 import {
   KOPPAJS_ROUTE_CHANGE_EVENT,
   KoppajsRouter,
@@ -63,6 +63,9 @@ function bootRouter() {
     routes,
     outlet,
     root: document,
+    presentation: {
+      waitUntilReady: whenComponentTreeReady,
+    },
   });
 
   const syncRouteLinks = () => {

@@ -30,6 +30,9 @@ The starter wires `@koppajs/koppajs-router` in `src/main.ts`.
 Each renderable route supplies the title, description, and component tag
 required by the router at runtime.
 
+`presentation.waitUntilReady` uses `whenComponentTreeReady` from KoppaJS Core
+to keep the previous page visible until the next component tree is ready.
+
 The route table contains:
 
 - `/` -> `home-page`

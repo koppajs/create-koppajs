@@ -144,7 +144,7 @@ test("copyStarterTemplate scaffolds the default starter and patch helpers update
   assert.equal(pkg.engines.node, ">=22.12.0");
   assert.equal(pkg.engines.pnpm, undefined);
   assert.equal(pkg.dependencies["@koppajs/koppajs-core"], "3.1.0");
-  assert.equal(pkg.devDependencies["@koppajs/koppajs-vite-plugin"], "1.0.4");
+  assert.equal(pkg.devDependencies["@koppajs/koppajs-vite-plugin"], "2.0.1");
   assert.equal(pkg.devDependencies["@types/node"], "25.6.0");
   assert.equal(pkg.devDependencies.typescript, "5.9.3");
   assert.equal(pkg.devDependencies.vite, "7.3.2");
@@ -189,12 +189,14 @@ test("copyStarterTemplate applies the router overlay when requested", (t) => {
   assert.equal(pkg.engines.pnpm, undefined);
   assert.equal(pkg.dependencies["@koppajs/koppajs-core"], "3.1.0");
   assert.equal(pkg.dependencies["@koppajs/koppajs-router"], "0.2.0");
-  assert.equal(pkg.devDependencies["@koppajs/koppajs-vite-plugin"], "1.0.4");
+  assert.equal(pkg.devDependencies["@koppajs/koppajs-vite-plugin"], "2.0.1");
   assert.equal(pkg.devDependencies["@types/node"], "25.6.0");
   assert.equal(pkg.devDependencies.typescript, "5.9.3");
   assert.equal(pkg.devDependencies.vite, "7.3.2");
   assert.equal(existsSync(join(target, "src", "router-page.kpa")), true);
   const routerMain = readFileSync(join(target, "src", "main.ts"), "utf-8");
+  assert.match(routerMain, /import \{ Core, whenComponentTreeReady \} from "@koppajs\/koppajs-core"/);
+  assert.match(routerMain, /new KoppajsRouter\(\{[^}]*presentation:\s*\{\s*waitUntilReady:\s*whenComponentTreeReady\b/);
   const routeDefinitions = [...routerMain.matchAll(/\{\s*path: "([^"]+)",([\s\S]*?)\}/g)];
   assert.deepEqual(routeDefinitions.map(([, path]) => path), ["/", "/router", "*"]);
   for (const [, , definition] of routeDefinitions) {

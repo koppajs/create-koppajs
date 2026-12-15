@@ -49,7 +49,8 @@ Purpose:
 
 - scaffold a real project into a temporary directory
 - verify required files exist
-- verify `package.json` is patched with the requested project name
+- verify `package.json` is patched with the requested project name and retains
+  the expected Core, Vite plugin, and optional router versions
 - verify `README.md` placeholder replacement happens correctly
 - verify representative invalid project names fail
 - verify scaffolding into an existing empty directory succeeds
