@@ -52,8 +52,12 @@ KoppaJS starter that:
   `package.json`, `tsconfig.json`, and `vite.config.mjs`.
 - Every starter `package.json` must declare `@koppajs/koppajs-core` pinned to
   `3.1.0`.
+- Every starter must pin `@koppajs/koppajs-vite-plugin` to `2.0.1` in
+  `devDependencies`.
 - The `router` starter `package.json` must declare
-  `@koppajs/koppajs-router` pinned to `0.2.0`.
+  `@koppajs/koppajs-router` pinned to `0.2.1`.
+- The `router` starter must pass Core’s `whenComponentTreeReady` to
+  `presentation.waitUntilReady` in the router constructor.
 - Every final renderable route in the `router` starter, including the wildcard
   fallback, must declare a non-empty `title`, `description`, and `componentTag`.
 - The starter must expose `dev`, `build`, `typecheck`, and `serve` scripts in

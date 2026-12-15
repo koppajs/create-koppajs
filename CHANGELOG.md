@@ -12,7 +12,20 @@ not every internal refactor.
 
 ## [Unreleased]
 
-_No unreleased changes yet._
+This section is intentionally empty.
+
+---
+
+## [1.3.6] — Readiness-aware Router Starter
+
+**2026-12-15**
+
+### Changed
+
+- Pin Router 0.2.1 in the router starter.
+- Pin `@koppajs/koppajs-vite-plugin` to `2.0.1` in both starters.
+- Use Core’s `whenComponentTreeReady` for `presentation.waitUntilReady` in
+  the router starter.
 
 ---
 
